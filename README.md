@@ -1,8 +1,8 @@
-# 👋 Hi, I'm a curious mind building my future in tech
+# 👋 Hi there , I'm Cayden Riley Govender
 
 ## 🎓 About Me
 
-I'm a student currently pursuing a **Bachelor of Science in Information Technology at Richfield**.
+I'm a student currently pursuing a **Bachelor of Science in Information Technology undergrad degree at Richfield**.
 
 My educational journey has been wonderfully diverse. It began at **Mount Edgecombe Private School** in Durban, continued at **Arboretum Primary School** in Richards Bay, and then **Highveld Primary** in Johannesburg. I finally returned to Durban, where I completed my secondary education at **Seatides Combined School**, graduating in my matric year of **2024 with 5 distinctions**.
 
