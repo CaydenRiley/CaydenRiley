@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="banner.svg" alt="Animated terminal banner" width="600"/>
+  <img src="loading.svg" alt="Loading animation" width="600"/>
 </div>
 
 # 👋 Hi there, I'm Cayden - an enthusiastic programmer compiling my future in IT , one byte at a time !
