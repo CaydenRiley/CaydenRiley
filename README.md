@@ -1,8 +1,8 @@
-# 👋 Hi there , I'm Cayden Riley Govender
+# 👋 Hi, I'm a curious mind building my future in tech
 
 ## 🎓 About Me
 
-I'm a student currently pursuing a **Bachelor of Science in Information Technology undergrad degree at Richfield**.
+I'm a student currently pursuing a **Bachelor of Science in Information Technology at Richfield**.
 
 My educational journey has been wonderfully diverse. It began at **Mount Edgecombe Private School** in Durban, continued at **Arboretum Primary School** in Richards Bay, and then **Highveld Primary** in Johannesburg. I finally returned to Durban, where I completed my secondary education at **Seatides Combined School**, graduating in my matric year of **2024 with 5 distinctions**.
 
@@ -27,16 +27,10 @@ Aside from my obsession with the world of IT, I enjoy:
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="Python" width="48" height="48"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" alt="MySQL" width="48" height="48"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" alt="React" width="48" height="48"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" alt="PHP" width="48" height="48"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="HTML" width="48" height="48"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" alt="C++" width="48" height="48"/>
 </p>
-
-| Technology | Category |
-|------------|----------|
-| Delphi     | Programming Language |
-| CSS        | Styling / Frontend |
-| JavaScript | Programming Language |
-| Python     | Programming Language |
-| MySQL      | Database |
-| React      | Frontend Library |
 
 ## 🎯 Goals
 
