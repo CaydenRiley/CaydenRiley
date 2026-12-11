@@ -17,6 +17,7 @@ Aside from my obsession with the world of IT, gadgets and gizmos, I enjoy:
 - 📖 Reading and writing poetry
 - 🥾 Nature hikes
 - 🏋️ Gyming, particularly strength and hypertrophy training
+  
 
 ## 🛠️ Skill Set
 
@@ -46,4 +47,4 @@ Aside from my obsession with the world of IT, gadgets and gizmos, I enjoy:
 
 ---
 
-*Striving with ambition ! * ~C.R.G~ ✨
+*Striving with ambition !* ~C.R.G ✨
