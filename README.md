@@ -43,7 +43,6 @@ Aside from my obsession with the world of IT, gadgets and gizmos, I enjoy:
 - 🌍 Use technology to create solutions that make a positive impact on people's lives
 - 📚 Keep learning every day, in tech and beyond
 
-## 📫 Let's Connect
 
 ---
 
