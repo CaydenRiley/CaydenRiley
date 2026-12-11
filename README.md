@@ -47,4 +47,5 @@ Aside from my obsession with the world of IT, gadgets and gizmos, I enjoy:
 ---
 
 *Striving with ambition !* ~C.R.G ✨
-N.B - This is a clone of my original account as I have lost access to the primary account
+
+N.B - This is a copy of my original account as I have lost access to my old account
