@@ -6,7 +6,7 @@ I'm a student currently pursuing a **Bachelor of Science in Information Technolo
 
 My educational journey thus far has been wonderfully diverse. Beginning at **Mount Edgecombe Private School** in Durban, continued at **Arboretum Primary School** in Richards Bay, and then **Highveld Primary** in Johannesburg. I finally returned to Durban, where I completed my secondary education at **Seatides Combined School**, graduating in my matric year of **2024 with 5 distinctions** ( IT being my proudest distinction, of course 😉) .
 
-Alongside my academic achievements, I am also a graduate of the Sri Sathya Sai Education in Human Values (SSSEHV) programme, having successfully completed its 12-year character and human values curriculum. This experience has played a significant role in shaping my principles, character, and approach to life as education without principle and character is futile. I've also furthered my passion for poetry and am a published artist as of 2022.
+Alongside my academic achievements, I am also a graduate of the **Sri Sathya Sai Education in Human Values (SSSEHV)** programme, having successfully completed its 12-year character and human values curriculum. This experience has played a significant role in shaping my principles, character, and approach to life as education without principle and character is futile. I've also furthered my passion for poetry and am a published artist as of 2022.
 
 I'm someone who is constantly seeking betterment, driven by a fire for curiosity that keeps me learning, questioning and growing.
 
