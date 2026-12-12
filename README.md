@@ -47,6 +47,10 @@ Aside from my obsession with the world of IT, gadgets and gizmos, I enjoy:
 - 🌍 Use technology to create solutions that make a positive impact on people's lives
 - 📚 Keep learning every day, in tech and beyond
 
+<div align="center">
+  <img src="tetris-footer.svg" alt="Tetris blocks falling" width="600"/>
+</div>
+
 
 ---
 
